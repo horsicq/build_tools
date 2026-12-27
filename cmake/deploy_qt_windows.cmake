@@ -95,6 +95,13 @@ if(WIN32)
         )
     endif()
 
+    if(NOT "${Qt5Qml_VERSION}" STREQUAL "")
+        _deploy_qt_windows_install_files("${_deploy_qt_windows_prefix}" "."
+            "bin/Qt5Qml.dll"
+            "bin/Qt5Network.dll"
+        )
+    endif()
+
     if(NOT "${Qt5Script_VERSION}" STREQUAL "")
         _deploy_qt_windows_install_files("${_deploy_qt_windows_prefix}" "."
             "bin/Qt5Script.dll"
